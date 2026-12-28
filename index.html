@@ -17,6 +17,7 @@
 <meta property="og:locale" content="zh_TW">
 <meta name="twitter:card" content="summary_large_image">
 <script type="application/ld+json">{"@context": "https://schema.org", "@type": "GeneralContractor", "name": "英雄工程股份有限公司", "alternateName": ["英雄工程", "HERO ENGINEERING CO., LTD."], "url": "https://jason233223-png.github.io/hero-engineering/", "logo": "https://jason233223-png.github.io/hero-engineering/img/logo.png", "image": "https://jason233223-png.github.io/hero-engineering/img/yulon.jpg", "telephone": "+886-2-8292-3366", "email": "heroone1901@gmail.com", "foundingDate": "2017", "address": {"@type": "PostalAddress", "streetAddress": "民義路一段287巷30-9號", "addressLocality": "五股區", "addressRegion": "新北市", "addressCountry": "TW"}, "areaServed": "TW", "description": "英雄工程股份有限公司，甲級綜合工程承攬，專注科技廠房、百貨賣場與公共工程，結合集團土地開發、營造、裝修，提供一條龍整合服務。"}</script>
+<base href="/hero-engineering/">
 <link rel="icon" href="img/favicon.png">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Sans+TC:wght@400;500;700;900&display=swap">
@@ -183,13 +184,13 @@ section[data-view].show{display:block}
 @media(prefers-reduced-motion:no-preference){section[data-view].show{animation:in .25s ease-out}@keyframes in{from{opacity:0}to{opacity:1}}.slides{scroll-behavior:smooth}}
 </style>
 </head>
-<body>
+<body data-page="home">
 
 <header>
  <div class="in">
-  <a class="logo" href="#home"><span class="mark"><img src="img/logo.png" alt="英雄工程 HERO 標誌"></span><span>英雄工程<small>HERO ENGINEERING CO., LTD.</small></span></a>
+  <a class="logo" href="./"><span class="mark"><img src="img/logo.png" alt="英雄工程 HERO 標誌"></span><span>英雄工程<small>HERO ENGINEERING CO., LTD.</small></span></a>
   <nav id="nav" aria-label="主選單">
-   <a href="#home">首頁</a><a href="#about">關於我們</a><a href="#services">服務項目</a><a href="#landmarks">代表建案</a><a href="#projects">工程實績</a><a href="#knowledge">知識庫</a><a href="#contact">聯絡我們</a>
+   <a href="./">首頁</a><a href="about/">關於我們</a><a href="services/">服務項目</a><a href="landmarks/">代表建案</a><a href="projects/">工程實績</a><a href="knowledge/">知識庫</a><a href="contact/">聯絡我們</a>
   </nav>
  </div>
 </header>
@@ -207,7 +208,7 @@ section[data-view].show{display:block}
    <span class="kicker">英雄工程股份有限公司 ‧ 品質 ‧ 誠信 ‧ 永續經營</span>
    <h1>說到做到，<br>才是英雄</h1>
    <p>以實力超越期待，以紀律如期實現。從木工做起，到承攬科技廠房、大型商場與公共工程的甲級團隊。</p>
-   <div class="btns"><a class="btn g" href="#landmarks">看代表建案</a><a class="btn" href="#contact">工程洽詢</a></div>
+   <div class="btns"><a class="btn g" href="landmarks/">看代表建案</a><a class="btn" href="contact/">工程洽詢</a></div>
   </div></div></div>
   <div class="ctrl"><button type="button" id="prev" aria-label="上一張">‹</button><button type="button" id="next" aria-label="下一張">›</button><div class="dots" id="dots"></div></div>
  </div>
@@ -226,7 +227,7 @@ section[data-view].show{display:block}
     <span class="kicker">我們的起點</span>
     <h2>從木工做起</h2>
     <p class="lead">英雄的工法從木作開始。集團旗下萊得爾室內裝修有自己的木工廠和木作師傅，現場由資深師傅帶班，再一路做到營造與大型裝修。</p>
-    <div class="btns"><a class="btn b" href="#about">看英雄的故事</a></div>
+    <div class="btns"><a class="btn b" href="about/">看英雄的故事</a></div>
    </div>
   </div>
  </div>
@@ -241,7 +242,7 @@ section[data-view].show{display:block}
    <h2>代表建案</h2>
    <p class="lead">從大型商場到科技廠房，英雄工程與集團團隊完成的指標工程。</p>
    <div class="proj" id="featured"></div>
-   <div class="btns"><a class="btn b" href="#landmarks">看代表建案詳情</a><a class="btn b" href="#projects">看全部實績</a></div>
+   <div class="btns"><a class="btn b" href="landmarks/">看代表建案詳情</a><a class="btn b" href="projects/">看全部實績</a></div>
   </div>
  </div>
 </section>
@@ -560,11 +561,12 @@ sl.addEventListener('scroll',()=>{const c=cur();[...dots.children].forEach((d,i)
 if(!matchMedia('(prefers-reduced-motion: reduce)').matches)auto=setInterval(()=>{if(!document.hidden&&sl.offsetParent)goTo(cur()+1)},6000);
 
 const views=[...document.querySelectorAll('section[data-view]')];
+const PATH={home:'./',about:'about/',services:'services/',landmarks:'landmarks/',projects:'projects/',knowledge:'knowledge/',contact:'contact/'};
 const go=()=>{
  const h=location.hash.slice(1);
- const v=views.some(s=>s.dataset.view===h)?h:'home';
+ const v=views.some(s=>s.dataset.view===h)?h:(document.body.dataset.page||'home');
  views.forEach(s=>s.classList.toggle('show',s.dataset.view===v));
- document.querySelectorAll('#nav a').forEach(a=>a.getAttribute('href')==='#'+v?a.setAttribute('aria-current','page'):a.removeAttribute('aria-current'));
+ document.querySelectorAll('#nav a').forEach(a=>a.getAttribute('href')===PATH[v]?a.setAttribute('aria-current','page'):a.removeAttribute('aria-current'));
  window.scrollTo(0,0);
 };
 addEventListener('hashchange',go);go();
