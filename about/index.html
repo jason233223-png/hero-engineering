@@ -190,7 +190,7 @@ section[data-view].show{display:block}
  <div class="in">
   <a class="logo" href="./"><span class="mark"><img src="img/logo.png" alt="英雄工程 HERO 標誌"></span><span>英雄工程<small>HERO ENGINEERING CO., LTD.</small></span></a>
   <nav id="nav" aria-label="主選單">
-   <a href="./">首頁</a><a href="about/">關於我們</a><a href="services/">服務項目</a><a href="landmarks/">代表建案</a><a href="projects/">工程實績</a><a href="knowledge/">知識庫</a><a href="contact/">聯絡我們</a>
+   <a href="./">首頁</a><a href="about/">關於我們</a><a href="services/">服務項目</a><a href="landmarks/">代表建案</a><a href="projects/">工程實績</a><a href="contact/">聯絡我們</a>
   </nav>
  </div>
 </header>
@@ -364,31 +364,6 @@ section[data-view].show{display:block}
  </div>
 </section>
 
-<section data-view="knowledge">
- <div class="band pagehead"><img src="img/library.jpg" alt="">
-  <div class="wrap">
-   <span class="kicker">英雄知識庫</span>
-   <h1>工程知識，一起累積</h1>
-   <p class="lead">整理建築與營造實務知識，給工程同業、業主與新進同仁參考。</p>
-  </div>
- </div>
- <div class="band">
-  <div class="wrap">
-   <input class="search" id="kbq" type="search" placeholder="搜尋主題，例如 LEED、BIM、建築皮殼" aria-label="搜尋知識庫">
-   <div class="kb" id="kb"></div>
-  </div>
- </div>
- <div class="band alt">
-  <div class="wrap">
-   <div class="note">
-    <p><b>內容來源與授權</b></p>
-    <p>本知識庫內容改作自「HJPLUS 台灣AEC產業技能開源知識庫」（h30190 與 GitHub 上的貢獻者），依 <a href="https://creativecommons.org/licenses/by-sa/4.0/deed.zh-hant">CC BY-SA 4.0</a> 授權，並以相同授權提供。英雄工程只把原文轉成網頁格式，沒有改寫內容。原始專案：<a href="https://github.com/h30190/HJPLUS_Taiwan_Architect_KB">github.com/h30190/HJPLUS_Taiwan_Architect_KB</a></p>
-    <p>原作者說明：內容由社群志工貢獻、部分由 AI 生成，未經技師或建築師查證，不可作為設計、施工或送審的最終依據，使用前請自行查核最新法規原文。</p>
-   </div>
-  </div>
- </div>
-</section>
-
 <section data-view="contact">
  <div class="band pagehead"><img src="img/alishan.jpg" alt="">
   <div class="wrap">
@@ -431,7 +406,7 @@ section[data-view].show{display:block}
  <div class="wrap">
   <div style="display:flex;gap:14px;align-items:center"><span class="mark"><img src="img/logo.png" alt=""></span><div><b>英雄工程股份有限公司</b><br>HERO ENGINEERING CO., LTD.<br>說到做到，才是英雄</div></div>
   <div>電話 02-8292-3366<br>heroone1901@gmail.com<br>新北市五股區民義路一段287巷30-9號</div>
-  <div>甲級綜合工程承攬<br>科技廠房 ‧ 百貨賣場 ‧ 公共工程<br>知識庫內容依 CC BY-SA 4.0 授權</div>
+  <div>甲級綜合工程承攬<br>科技廠房 ‧ 百貨賣場 ‧ 公共工程</div>
  </div>
 </footer>
 
@@ -530,21 +505,6 @@ const drawP=()=>{
 fl.addEventListener('click',e=>{const b=e.target.closest('button');if(b){cat=b.dataset.c;drawP()}});
 drawP();
 
-const KB=[
- ['建築顧問方法論','顧問答覆的方法與紀律：來源管控、確定性標示與檢核分級。',['不確定性標示與來源管控','來源查證','檢核分級']],
- ['建築設計與規劃','建築基礎知識、重要建築師與理論、設計框架與永續認證系統。',['建築基礎知識','設計框架','永續認證系統']],
- ['建築性能','綠建築與建築性能評估，包含認證等級與評估類別。',['LEED 認證','綠建築','室內環境品質']],
- ['專業複委託','材料設備與專業分工，從建築皮殼的熱工、防水到氣密性設計。',['建築皮殼','防水系統','氣密性設計','台灣氣候特性']],
- ['設計軟體與工具','BIM 工具與常用設計軟體的工作流程與協同作業。',['BIM 工具','Archicad 基礎工作流程','協同作業']]
-];
-const kbEl=$('kb'),q=$('kbq');
-const drawK=()=>{
- const t=q.value.trim().toLowerCase();
- const list=KB.filter(([n,d,tags])=>!t||[n,d,...tags].join(' ').toLowerCase().includes(t));
- kbEl.innerHTML=list.length?list.map(([n,d,tags])=>`<div class="card"><h3>${n}</h3><p style="margin-bottom:10px">${d}</p>${tags.map(x=>`<span class="pill">${x}</span>`).join('')}</div>`).join(''):'<p>找不到相關主題，換個關鍵字試試。</p>';
-};
-q.addEventListener('input',drawK);drawK();
-
 $('jobs').innerHTML=['工地主任','現場工程師','內業工程師','採購人員'].map(t=>`<div class="card"><h3>${t}</h3><p>工作地點：新北</p></div>`).join('');
 
 const sl=$('slides'),n=sl.children.length,dots=$('dots');
@@ -561,7 +521,7 @@ sl.addEventListener('scroll',()=>{const c=cur();[...dots.children].forEach((d,i)
 if(!matchMedia('(prefers-reduced-motion: reduce)').matches)auto=setInterval(()=>{if(!document.hidden&&sl.offsetParent)goTo(cur()+1)},6000);
 
 const views=[...document.querySelectorAll('section[data-view]')];
-const PATH={home:'./',about:'about/',services:'services/',landmarks:'landmarks/',projects:'projects/',knowledge:'knowledge/',contact:'contact/'};
+const PATH={home:'./',about:'about/',services:'services/',landmarks:'landmarks/',projects:'projects/',contact:'contact/'};
 const go=()=>{
  const h=location.hash.slice(1);
  const v=views.some(s=>s.dataset.view===h)?h:(document.body.dataset.page||'home');
