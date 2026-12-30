@@ -199,6 +199,13 @@ section[data-view].show{display:block}
 .enhero h1{font-size:clamp(40px,7vw,88px)}
 .enhero p{color:#dfe6f5;font-size:19px;max-width:640px}
 section{display:block}
+.pj .im img,.pc .im img,.lm .gal img,.photo img{cursor:zoom-in}
+#lb{border:0;padding:0;background:transparent;max-width:96vw;max-height:96vh;overflow:visible}
+#lb::backdrop{background:rgba(5,10,20,.9)}
+#lb figure{margin:0}
+#lb img{max-width:96vw;max-height:86vh;width:auto;height:auto;object-fit:contain;display:block;margin:auto;border-radius:6px}
+#lb figcaption{color:#fff;text-align:center;padding:10px 8px 0;font-weight:700}
+#lbx{position:fixed;top:10px;right:14px;font-size:32px;line-height:1;background:rgba(0,0,0,.4);border:0;border-radius:99px;color:#fff;cursor:pointer;min-width:48px;min-height:48px}
 </style>
 </head>
 <body>
@@ -304,5 +311,11 @@ section{display:block}
   <div>Class A general contractor<br>High-tech facilities · Shopping malls · Public works</div>
  </div>
 </footer>
+<dialog id="lb" aria-label="Enlarged photo"><button type="button" id="lbx" aria-label="Close">×</button><figure><img id="lbi" alt=""><figcaption id="lbc"></figcaption></figure></dialog>
+<script>
+(()=>{const d=document.getElementById('lb'),i=document.getElementById('lbi'),c=document.getElementById('lbc');if(!d||!d.showModal)return;
+document.addEventListener('click',e=>{const im=e.target.closest('.pj .im img,.pc .im img,.lm .gal img,.photo img');if(!im)return;i.src=im.currentSrc||im.src;i.alt=im.alt;c.textContent=im.alt||'';d.showModal()});
+d.addEventListener('click',e=>{if(e.target!==i)d.close()});})();
+</script>
 </body>
 </html>

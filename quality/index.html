@@ -194,6 +194,13 @@ section[data-view].show{display:block}
 .chk{display:flex;flex-wrap:wrap;gap:8px;margin-top:12px}.chk span{background:var(--alt);border:1px solid var(--line);border-radius:99px;padding:4px 12px;font-size:14px}
 .ck{margin:10px 0 0;padding-left:1.2em;color:var(--mute);font-size:15px}.ck li{margin:4px 0}.two .ck{font-size:16px;color:var(--ink)}.ck b{color:var(--acc)}
 .lv{display:inline-block;background:var(--blue);color:#fff;border-radius:4px;padding:0 8px;font-size:13px;margin-bottom:8px}
+.pj .im img,.pc .im img,.lm .gal img,.photo img{cursor:zoom-in}
+#lb{border:0;padding:0;background:transparent;max-width:96vw;max-height:96vh;overflow:visible}
+#lb::backdrop{background:rgba(5,10,20,.9)}
+#lb figure{margin:0}
+#lb img{max-width:96vw;max-height:86vh;width:auto;height:auto;object-fit:contain;display:block;margin:auto;border-radius:6px}
+#lb figcaption{color:#fff;text-align:center;padding:10px 8px 0;font-weight:700}
+#lbx{position:fixed;top:10px;right:14px;font-size:32px;line-height:1;background:rgba(0,0,0,.4);border:0;border-radius:99px;color:#fff;cursor:pointer;min-width:48px;min-height:48px}
 </style>
 </head>
 <body data-page="quality">
@@ -618,6 +625,12 @@ const go=()=>{
 };
 addEventListener('hashchange',go);go();
 }
+</script>
+<dialog id="lb" aria-label="放大照片"><button type="button" id="lbx" aria-label="關閉">×</button><figure><img id="lbi" alt=""><figcaption id="lbc"></figcaption></figure></dialog>
+<script>
+(()=>{const d=document.getElementById('lb'),i=document.getElementById('lbi'),c=document.getElementById('lbc');if(!d||!d.showModal)return;
+document.addEventListener('click',e=>{const im=e.target.closest('.pj .im img,.pc .im img,.lm .gal img,.photo img');if(!im)return;i.src=im.currentSrc||im.src;i.alt=im.alt;c.textContent=im.alt||'';d.showModal()});
+d.addEventListener('click',e=>{if(e.target!==i)d.close()});})();
 </script>
 </body>
 </html>
