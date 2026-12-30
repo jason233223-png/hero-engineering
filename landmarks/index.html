@@ -170,6 +170,8 @@ a:focus-visible,button:focus-visible,input:focus-visible,.slides:focus-visible{o
 .info dt{color:var(--mute)}
 .info dd{margin:0;font-weight:500}
 
+.film{width:100%;aspect-ratio:16/9;display:block;border-radius:8px;background:#0a1730}
+
 .pagehead{position:relative;color:#fff;background:var(--navy);overflow:hidden}
 .pagehead>img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;opacity:.32}
 .pagehead .wrap{position:relative}
@@ -182,6 +184,14 @@ footer b{color:#fff;font-size:17px}
 section[data-view]{display:none}
 section[data-view].show{display:block}
 @media(prefers-reduced-motion:no-preference){section[data-view].show{animation:in .25s ease-out}@keyframes in{from{opacity:0}to{opacity:1}}.slides{scroll-behavior:smooth}}
+.map{width:100%;aspect-ratio:16/7;border:0;border-radius:8px;display:block;background:var(--alt)}
+@media(max-width:700px){.map{aspect-ratio:4/3}}
+.news{display:grid;gap:14px}
+.news article{background:var(--card);border:1px solid var(--line);border-radius:8px;padding:18px 20px;display:grid;grid-template-columns:120px minmax(0,1fr);gap:16px}
+.news time{font-weight:700;color:var(--acc)}
+.news h3{margin-bottom:4px}.news p{margin:0;color:var(--mute)}
+@media(max-width:600px){.news article{grid-template-columns:minmax(0,1fr);gap:4px}}
+.chk{display:flex;flex-wrap:wrap;gap:8px;margin-top:12px}.chk span{background:var(--alt);border:1px solid var(--line);border-radius:99px;padding:4px 12px;font-size:14px}
 </style>
 </head>
 <body data-page="landmarks">
@@ -190,7 +200,7 @@ section[data-view].show{display:block}
  <div class="in">
   <a class="logo" href="./"><span class="mark"><img src="img/logo.png" alt="英雄工程 HERO 標誌"></span><span>英雄工程<small>HERO ENGINEERING CO., LTD.</small></span></a>
   <nav id="nav" aria-label="主選單">
-   <a href="./">首頁</a><a href="about/">關於我們</a><a href="services/">服務項目</a><a href="landmarks/">代表案例</a><a href="projects/">工程實績</a><a href="contact/">聯絡我們</a>
+   <a href="./">首頁</a><a href="about/">關於我們</a><a href="services/">服務項目</a><a href="landmarks/">代表案例</a><a href="projects/">工程實績</a><a href="quality/">品質工安</a><a href="news/">最新消息</a><a href="contact/">聯絡我們</a><a href="en/" lang="en" hreflang="en">EN</a>
   </nav>
  </div>
 </header>
@@ -218,6 +228,16 @@ section[data-view].show{display:block}
    <div><b>2017</b><span>英雄工程成立</span></div>
    <div><b>3 億元</b><span>集團資本額</span></div>
    <div><b>93 人</b><span>集團人力規模</span></div>
+  </div>
+ </div>
+ <div class="band navy">
+  <div class="wrap">
+   <span class="kicker">形象影片</span>
+   <h2>從一塊土地，到一個空間</h2>
+   <video class="film" controls playsinline preload="none" poster="img/hero-film.jpg" aria-label="英雄工程形象影片，85 秒，有配樂和字幕">
+    <source src="video/hero-film.mp4" type="video/mp4">
+    <a href="video/hero-film.mp4">觀看英雄工程形象影片</a>
+   </video>
   </div>
  </div>
  <div class="band">
@@ -364,6 +384,51 @@ section[data-view].show{display:block}
  </div>
 </section>
 
+<section data-view="quality">
+ <div class="band pagehead"><img src="img/safety.jpg" alt="">
+  <div class="wrap">
+   <span class="kicker">品質與工安</span>
+   <h1>安全第一，<br>品質到位</h1>
+   <p class="lead">每一天開工前先講安全，每一個工項都有標準動作和查驗點，合格才進下一道工序。</p>
+  </div>
+ </div>
+ <div class="band">
+  <div class="wrap">
+   <h2>工地每天怎麼做</h2>
+   <div class="kb">
+    <div class="card"><h3>開工前工具箱會議</h3><p>每天開工前由領班主持，說明當天的作業區域、工項和危害，出工人員親自簽名。</p></div>
+    <div class="card"><h3>停檢點分級查驗</h3><p>結構、防水、機電等工項設有停檢點，自主檢查和監造查驗合格，才進行下一道工序。</p></div>
+    <div class="card"><h3>工安紅線</h3><p>高處作業雙鉤安全帶確實扣掛，開口設防護與防墜網，每天審查出工人員勞保，工區嚴禁飲酒。</p></div>
+    <div class="card"><h3>天候防災</h3><p>颱風前收捲施工架防塵網、清通排水、釋放塔吊迴轉，豪大雨依標準停工。</p></div>
+   </div>
+  </div>
+ </div>
+ <div class="band alt">
+  <div class="wrap two">
+   <div>
+    <h2>標準動作，寫成手冊</h2>
+    <p>英雄把常見工項整理成標準作業：每一項都有施工步驟、尺寸公差與驗收標準、常見錯誤和對應的自主檢查表，也是新進同仁的教育訓練教材。</p>
+    <div class="chk"><span>鋼筋續接器扭力校核</span><span>保護層墊塊配置</span><span>浴室陽台止水墩</span><span>防水塗佈與 48 小時試水</span><span>給水管路試壓</span><span>輕隔間骨架與封板</span></div>
+    <p style="margin-top:16px">每週召開工務協調會，配合監造查驗，進度與品質問題當週處理。</p>
+   </div>
+   <div class="photo"><img src="img/beineng.jpg" alt="貝能數據中心施工現場"></div>
+  </div>
+ </div>
+</section>
+
+<section data-view="news">
+ <div class="band pagehead"><img src="img/yulon.jpg" alt="">
+  <div class="wrap">
+   <span class="kicker">最新消息</span>
+   <h1>英雄動態</h1>
+   <p class="lead">開工、完工、得標與公司消息。</p>
+  </div>
+ </div>
+ <div class="band">
+  <div class="wrap"><div class="news" id="news"></div></div>
+ </div>
+</section>
+
 <section data-view="contact">
  <div class="band pagehead"><img src="img/alishan.jpg" alt="">
   <div class="wrap">
@@ -389,6 +454,13 @@ section[data-view].show{display:block}
      <div>洽詢<small>需求說明</small></div><div>現勘<small>了解現場</small></div><div>估價<small>報價規劃</small></div><div>簽約<small>確認範圍</small></div><div>施工<small>進度管控</small></div><div>交付<small>驗收保固</small></div>
     </div>
    </div>
+  </div>
+ </div>
+ <div class="band" style="padding-top:0">
+  <div class="wrap">
+   <h2>交通位置</h2>
+   <iframe class="map" title="英雄工程位置地圖" loading="lazy" referrerpolicy="no-referrer-when-downgrade" src="https://www.google.com/maps?q=%E6%96%B0%E5%8C%97%E5%B8%82%E4%BA%94%E8%82%A1%E5%8D%80%E6%B0%91%E7%BE%A9%E8%B7%AF%E4%B8%80%E6%AE%B5287%E5%B7%B730-9%E8%99%9F&amp;output=embed"></iframe>
+   <div class="btns"><a class="btn b" href="https://www.google.com/maps/search/?api=1&amp;query=%E6%96%B0%E5%8C%97%E5%B8%82%E4%BA%94%E8%82%A1%E5%8D%80%E6%B0%91%E7%BE%A9%E8%B7%AF%E4%B8%80%E6%AE%B5287%E5%B7%B730-9%E8%99%9F" target="_blank" rel="noopener">用 Google 地圖導航</a></div>
   </div>
  </div>
  <div class="band alt">
@@ -505,6 +577,11 @@ const drawP=()=>{
 fl.addEventListener('click',e=>{const b=e.target.closest('button');if(b){cat=b.dataset.c;drawP()}});
 drawP();
 
+const NEWS=[
+ ['2026-12','英雄工程官方網站上線','網站介紹英雄工程的服務項目、代表案例與工程實績，也能直接查到聯絡方式和交通位置。']
+];
+$('news').innerHTML=NEWS.map(([d,t,p])=>`<article><time>${esc(d)}</time><div><h3>${esc(t)}</h3><p>${esc(p)}</p></div></article>`).join('');
+
 $('jobs').innerHTML=['工地主任','現場工程師','內業工程師','採購人員'].map(t=>`<div class="card"><h3>${t}</h3><p>工作地點：新北</p></div>`).join('');
 
 const sl=$('slides'),n=sl.children.length,dots=$('dots');
@@ -521,7 +598,7 @@ sl.addEventListener('scroll',()=>{const c=cur();[...dots.children].forEach((d,i)
 if(!matchMedia('(prefers-reduced-motion: reduce)').matches)auto=setInterval(()=>{if(!document.hidden&&sl.offsetParent)goTo(cur()+1)},6000);
 
 const views=[...document.querySelectorAll('section[data-view]')];
-const PATH={home:'./',about:'about/',services:'services/',landmarks:'landmarks/',projects:'projects/',contact:'contact/'};
+const PATH={home:'./',about:'about/',services:'services/',landmarks:'landmarks/',projects:'projects/',quality:'quality/',news:'news/',contact:'contact/'};
 const go=()=>{
  const h=location.hash.slice(1);
  const v=views.some(s=>s.dataset.view===h)?h:(document.body.dataset.page||'home');
