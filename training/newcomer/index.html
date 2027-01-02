@@ -1,0 +1,149 @@
+<!DOCTYPE html>
+<html lang="zh-Hant" data-site><head><meta charset="utf-8">
+<title>建案新人學堂｜英雄工程教育訓練</title>
+<meta name="description" content="英雄工程教育訓練：照施工流程一課一課學，從土地、建照、地下、結構、裝修到使用執照與交屋。">
+<link rel="canonical" href="https://jason233223-png.github.io/hero-engineering/training/newcomer/">
+<link rel="icon" href="../../img/favicon.png">
+<meta name="claude:search" content="營造新進員工的線上學習網頁。學員照施工流程的順序一課一課上，答對測驗題才解鎖下一課，插圖裡的大樓會跟著進度蓋起來。內容從土地、建照、地下、結構、裝修到使用執照與交屋。也可稱為教育訓練課程、學習地圖、線上課程網站。">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Sans+TC:wght@400;500;700;900&display=swap">
+<style>
+:root{color-scheme:light dark;--bg:light-dark(#fff,#0b2127);--ink:light-dark(#0f2e33,#e9f4f3);--dim:light-dark(#48656a,#a3bdc0);--line:light-dark(#cfdcdc,#28464d);--sky:light-dark(#86d3da,#11424d);--far:light-dark(#6fc2cb,#17525e);--soil:light-dark(#b9683f,#7c432a);--soil2:light-dark(#984f2e,#5f311f);--red:#d4351b;--redt:light-dark(#c22d15,#ff8a70);--con:light-dark(#dcd9d2,#b9b7b1);--con2:light-dark(#aaa69d,#85827b);--wall:light-dark(#fbf4e6,#d8d0c0);--tint:light-dark(#e3f4f5,#12323a);--gl:light-dark(#0f2e33a0,#d5eef0a0)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}html{scroll-padding-top:16px}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.65 "Noto Sans TC","PingFang TC","Microsoft JhengHei",sans-serif;overflow-x:clip}
+h1,h2,h3,p,ol,ul{margin:0}ol,ul{padding:0;list-style:none}
+h1{font-size:clamp(34px,4.4vw,52px);line-height:1.12;font-weight:900;text-wrap:balance}
+h2{font-size:clamp(25px,3vw,34px);line-height:1.2;font-weight:900}h3{font-size:19px;line-height:1.4;font-weight:700}
+a{color:inherit}:focus-visible{outline:3px solid var(--red);outline-offset:3px}
+.band{padding:clamp(32px,4.5vw,64px) max(5vw,16px)}.in{max-width:1240px;margin:auto}
+.btn{display:inline-flex;align-items:center;justify-content:center;min-height:48px;padding:10px 24px;border:0;border-radius:6px;background:var(--red);color:#fff;font-family:inherit;font-weight:700;font-size:17px;line-height:1.3;text-decoration:none;cursor:pointer}
+.btn.q{background:none;color:var(--ink);box-shadow:inset 0 0 0 2px var(--ink)}
+.site{display:none}[data-site] .site{display:flex;align-items:center;gap:12px;padding:8px max(5vw,16px);font-weight:900;font-size:19px;text-decoration:none;min-height:62px}.site span{display:grid;place-items:center;width:46px;height:46px;border-radius:8px;background:#1f3f8f}.site small{font-size:15px;font-weight:500;text-decoration:underline;margin-left:auto}
+.hero{background:var(--sky);overflow:hidden;padding:0 max(5vw,16px)}
+.hero .in{display:grid;grid-template-columns:minmax(0,5fr) minmax(0,7fr);gap:24px}
+.hero .t{padding-top:clamp(28px,4vw,56px);display:grid;gap:16px;align-content:start;justify-items:start;position:relative}
+.hero p{max-width:26em}.hero svg{display:block;width:100%;overflow:visible}
+.bar{width:100%;max-width:360px;height:10px;border-radius:5px;background:var(--bg);overflow:hidden}.bar i{display:block;height:100%;background:var(--red)}
+.how{background:var(--ink);color:var(--bg)}.how ol{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:24px}.how b{display:block;font-size:20px}
+.ph{display:grid;grid-template-columns:minmax(0,4fr) minmax(0,8fr);gap:20px 48px;padding-block:40px;border-top:2px solid var(--ink)}
+.ph header{display:grid;gap:8px;align-content:start}.ph header p{color:var(--dim)}
+.ph li{position:relative;padding-left:60px}.ph li::before{content:"";position:absolute;left:21px;top:0;bottom:0;width:4px;background:var(--line)}
+.ph li:first-child::before{top:24px}.ph li:last-child::before{bottom:calc(100% - 24px)}
+.ph li.done::before{background:var(--ink)}
+.no{position:absolute;left:1px;top:8px;width:44px;height:44px;border-radius:50%;display:grid;place-items:center;font-weight:700;background:var(--bg);border:3px solid var(--line);color:var(--dim)}
+.done .no{background:var(--ink);border-color:var(--ink);color:var(--bg)}.now .no{background:var(--red);border-color:var(--red);color:#fff}
+.row{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:2px 16px;align-items:center;padding:12px 0 16px;text-decoration:none}
+a.row:hover h3{text-decoration:underline}.row p{color:var(--dim);font-size:15px;grid-column:1}.row .s{grid-column:2;grid-row:1/3;font-size:14px;color:var(--dim)}
+.now .s{color:var(--redt);font-weight:700}
+.gate{display:inline-block;margin-left:8px;padding:1px 8px;border-radius:4px;border:1.5px solid var(--redt);color:var(--redt);font-size:13px;font-weight:700;white-space:nowrap}
+.top{display:flex;flex-wrap:wrap;gap:12px 24px;align-items:center;justify-content:space-between;margin-bottom:32px}
+.tools{display:flex;flex-wrap:wrap;gap:8px 20px;align-items:center}label{display:flex;gap:10px;align-items:center;min-height:44px;cursor:pointer}input{width:22px;height:22px;accent-color:var(--red)}
+.txt{background:none;border:0;color:inherit;font:inherit;text-decoration:underline;min-height:44px;cursor:pointer;padding:0}
+.les{background:var(--sky)}.les .in{display:grid;grid-template-columns:minmax(0,5fr) minmax(0,7fr);gap:32px;align-items:center}
+.les .t{display:grid;gap:14px;justify-items:start}.les h1{word-break:keep-all;overflow-wrap:anywhere;font-size:clamp(32px,3.6vw,46px)}.les .gate{margin:0;border-color:var(--ink);color:var(--ink)}
+.vid{position:relative;aspect-ratio:16/9;border-radius:8px;overflow:hidden;background:var(--far)}.vid svg,.vid video{width:100%;height:100%;display:block}
+.vid span{position:absolute;left:0;bottom:0;background:var(--ink);color:var(--bg);padding:8px 16px;font-size:15px;font-weight:500;border-top-right-radius:8px}
+.flow{display:flex;flex-wrap:wrap;gap:12px 0;margin-top:20px}
+.flow li{flex:1 1 150px;padding:16px 16px 16px 32px;background:var(--tint);font-weight:700;line-height:1.4;min-height:84px;display:flex;align-items:center;clip-path:polygon(0 0,calc(100% - 16px) 0,100% 50%,calc(100% - 16px) 100%,0 100%,16px 50%);margin-right:-8px}
+.two{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:32px 56px;padding-top:0}
+.pts{margin-top:12px}.pts li{padding:12px 0;border-bottom:1px solid var(--line);font-size:17px}.lk{margin-top:20px;font-weight:500}.lk b{color:var(--redt);display:block}
+.opt{display:grid;gap:10px;margin:16px 0}.opt button{min-height:52px;padding:12px 16px;text-align:left;font-family:inherit;font-weight:500;font-size:16px;line-height:1.4;color:inherit;background:var(--bg);border:2px solid var(--line);border-radius:6px;cursor:pointer}
+.opt button:hover{border-color:var(--ink)}.opt .ok{background:var(--ink);border-color:var(--ink);color:var(--bg)}.opt .no2{border-color:var(--red)}
+.nav{display:flex;flex-wrap:wrap;gap:12px;justify-content:space-between;border-top:2px solid var(--ink);padding-top:24px}
+footer{background:var(--soil2);color:#fff}footer p{max-width:60em}
+@media(max-width:900px){.hero .in,.les .in,.two{grid-template-columns:minmax(0,1fr)}.hero svg{max-width:620px;margin:auto}.ph{grid-template-columns:minmax(0,1fr)}.how ol{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(max-width:600px){svg text{font-size:30px}h1{font-size:33px}.flow{display:grid;gap:6px}.flow li{min-height:0;margin:0;padding:12px 16px 20px;clip-path:polygon(0 0,50% 10px,100% 0,100% calc(100% - 10px),50% 100%,0 calc(100% - 10px));justify-content:center;text-align:center;padding-top:20px}.nav .btn{width:100%}.row{grid-template-columns:minmax(0,1fr)}.row .s{grid-column:1;grid-row:auto}}
+/* 大樓圖 */
+svg .gh *{fill:transparent!important;stroke:var(--gl)!important;stroke-width:1.5!important;stroke-dasharray:5 4}svg .hid{display:none}
+svg text{font-family:inherit;font-weight:700;font-size:25px;fill:var(--ink)}svg a:hover text{text-decoration:underline}
+</style></head><body><a class="site" href="../index.html"><span><img src="../../img/logo.png" alt="" width="30"></span>英雄工程<small>回教育訓練</small></a><main id="app"></main>
+<script src="course.js"></script>
+<script>{
+const L=[];COURSE.forEach((p,i)=>p.lessons.forEach(l=>L.push(Object.assign(l,{p:i,n:L.length+1}))));
+const KEY="site-course-v1";let S={done:[],open:false};
+try{const s=JSON.parse(localStorage.getItem(KEY));if(s&&Array.isArray(s.done))S=s}catch(e){}
+const save=()=>{try{localStorage.setItem(KEY,JSON.stringify(S))}catch(e){}};
+const done=l=>S.done.includes(l.id),cur=()=>L.find(l=>!done(l)),can=l=>S.open||done(l)||l===cur();
+const app=document.getElementById("app"),$=i=>document.getElementById(i);
+const R=(x,y,w,h,f,e="")=>`<rect x="${x}" y="${y}" width="${w}" height="${h}" fill="${f}" ${e}/>`;
+const P=(d,s,w=3,f="none")=>`<path d="${d}" stroke="${s}" stroke-width="${w}" fill="${f}"/>`;
+const rep=(n,f)=>Array.from({length:n},(_,i)=>f(i)).join("");
+// 地面 y=390；大樓 x 270–530，8 層，每層 36
+const fl=i=>390-36*(i+1);
+const ART={
+ pit:R(270,390,260,130,"var(--sky)"),
+ strut:rep(3,i=>R(270,412+i*36,260,6,"#e0a021")),
+ piles:rep(5,i=>R(284+i*54,536,16,70,"var(--con2)")),
+ dwall:R(256,390,14,176,"var(--con2)")+R(530,390,14,176,"var(--con2)"),
+ raft:R(270,516,260,20,"var(--con)")+rep(3,i=>R(270,390+i*42,260,7,"var(--con)"))+rep(4,i=>R(270+i*83,390,10,128,"var(--con2)")),
+ setout:P("M262 384H538",'var(--red)',4)+rep(4,i=>R(268+i*85,372,5,18,"var(--red)")),
+ cols:rep(4,i=>R(270+i*83.3,102,10,288,"var(--con2)")),
+ slabs:rep(7,i=>R(270,fl(i),260,7,"var(--con)")),
+ roof:R(264,98,272,10,"var(--con)")+R(330,70,70,28,"var(--con)"),
+ rebar:rep(4,i=>P(`M${272+i*83.3} 98V82M${278+i*83.3} 98V82`,"#8a3a1e",2.5)),
+ form:R(364,110,76,28,"#e3b25c")+P("M382 110V138M402 110V138M422 110V138","#9a6a22",2),
+ wall:rep(7,i=>R(444,fl(i)+7,5,29,"#c9694a")),
+ tile:rep(7,i=>R(364,fl(i)-3,166,3,"#5f8f96")),
+ lift:R(332,105,26,285,"#35555c")+R(335,262,20,30,"#f2c14b"),
+ pipe:P("M362 108V514M362 180H440M362 252H440M362 324H440","#1f78c8",3.5),
+ fire:P("M367 108V390M367 149H524M367 221H524M367 293H524","var(--red)",2.5),
+ interior:rep(7,i=>i%2?R(470,fl(i)+23,38,13,"#c56b3c")+R(470,fl(i)+16,7,8,"#c56b3c"):R(390,fl(i)+22,32,4,"#8a5a34")+R(394,fl(i)+26,3,10,"#8a5a34")+R(415,fl(i)+26,3,10,"#8a5a34")),
+ lights:rep(7,i=>`<circle cx="410" cy="${fl(i)+12}" r="5" fill="#ffd95e"/><circle cx="490" cy="${fl(i)+12}" r="5" fill="#ffd95e"/>`)+P("M600 390V286M584 300H616","#5b4636",5)+P("M600 300Q570 330 530 318","#26383b",2),
+ facade:R(266,98,64,256,"var(--wall)")+P("M266 138H330M266 174H330M266 210H330M266 246H330M266 282H330M266 318H330","#d8c7a4",2),
+ window:rep(7,i=>R(277,fl(i)-27,18,20,"#3c8fa6")+R(301,fl(i)-27,18,20,"#3c8fa6")),
+ water:R(264,94,272,5,"#1f9e8f")+R(408,76,40,18,"#8fb9c4"),
+ scaffold:P("M540 390V104M562 390V104"+rep(8,i=>`M536 ${fl(i)+8}H566`)+rep(7,i=>`M540 ${fl(i)+8}L562 ${fl(i)+44-36}M540 ${fl(i)+36}L562 ${fl(i)+8}`),"#4d6a70",2.5),
+ crane:P("M214 390V44M230 390V44"+rep(14,i=>`M214 ${66+i*24}L230 ${42+i*24}`)+"M110 44H440M222 16L120 44M222 16L400 44M214 44L222 16L230 44","var(--red)",3)+R(112,46,34,24,"var(--con2)")+P("M390 44V84","#26383b",2),
+ fence:rep(6,i=>R(14+i*30,350,28,40,i%2?"#f4f4ee":"#2c8a5b"))+rep(3,i=>R(612+i*30,350,28,40,i%2?"#f4f4ee":"#2c8a5b")),
+ office:R(20,300,90,50,"#e8ecea")+R(20,296,90,6,"#35555c")+R(30,314,22,18,"#3c8fa6")+R(74,312,20,38,"#35555c"),
+ sign:R(132,300,56,40,"#fff")+R(132,300,56,10,"var(--red)")+P("M140 340V352M180 340V352","#5b4636",4)+P("M140 318H180M140 325H180M140 332H166","#8aa",2.5),
+ docs:R(20,252,90,44,"#dfe5e4")+R(20,248,90,6,"#35555c")+R(28,262,74,24,"#fff")+P("M34 269H60M34 275H56M34 281H60","#8aa",2.5)+R(70,266,12,15,"#c9694a")+R(85,266,12,15,"#e3b25c"),
+ wash:R(570,380,42,10,"#4d6a70")+rep(4,i=>P(`M${576+i*10} 380V${364+i%2*5}`,"#1f78c8",2.5))+P("M570 380V352M611 380V352M567 352H614","#35555c",3),
+ lab:R(124,376,74,4,"#5b4636")+P("M130 380V390M192 380V390","#5b4636",3)+rep(4,i=>R(130+i*17,354,11,22,"#aaa69d")+R(130+i*17,354,11,4,"#dcd9d2")),
+ stakes:P("M196 390V362M574 390V362","var(--red)",5)+P("M560 390V500","#f4e9d2",5)+rep(5,i=>R(556,402+i*20,9,9,i%2?"#6b3a22":"#e9c79c")),
+ trees:[[580,40],[626,52],[676,44],[160,46],[70,54]].map(([x,h])=>R(x-3,390-h/2,6,h/2,"#6b4a2f")+`<circle cx="${x}" cy="${390-h}" r="${h/2.1}" fill="#3f9a56"/><path d="M${x} ${390-h-h/2.1}a${h/2.1} ${h/2.1} 0 0 1 0 ${h/1.05}" fill="#2f7d45"/>`).join(""),
+ clean:"",plate:R(276,358,44,14,"var(--red)")+P("M283 365H313","#fff",2.5),
+ people:[[296,"#1f78c8"],[312,"#e0a021"],[240,"#d4351b"]].map(([x,c])=>`<circle cx="${x}" cy="371" r="4.5" fill="#f1c8a2"/>`+R(x-4.5,376,9,14,c)).join("")
+};
+const ORDER="stakes wash pit piles dwall raft cols slabs lift wall tile interior lights pipe fire form roof rebar water facade window setout office docs sign trees scaffold crane fence lab plate people clean".split(" ");
+const GHOST="piles dwall raft cols slabs roof facade crane fence".split(" "),TEMP="wash docs lab crane scaffold fence office sign stakes setout form rebar".split(" ");
+const scene=(has,vb,labels)=>{const ids=Object.fromEntries(L.map(l=>[l.part,l])),clean=ids.clean&&has(ids.clean);
+ return `<svg viewBox="${vb}" preserveAspectRatio="xMidYMid slice" role="img" aria-label="施工中的大樓剖面圖">`+
+ R(-2000,-900,5000,1290,"var(--sky)")+`<path d="M-2000 390V250H-60V290H40V230H120V390M560 390V210H650V262H740V300H3000V390Z" fill="var(--far)"/>`+
+ R(-2000,390,5000,900,"var(--soil)")+`<path d="M-2000 486Q-700 470 100 492T900 480T3000 490V1300H-2000Z" fill="var(--soil2)"/>`+
+ ORDER.map(k=>{const l=ids[k];if(!l||(clean&&TEMP.includes(k)))return"";
+  let c="";if(!has(l))c=GHOST.includes(k)?"gh":"hid";return`<g class="${c}">${ART[k]}${k=="pit"&&!(ids.raft&&has(ids.raft))?ART.strut:""}</g>`}).join("")+
+ (labels?[[4,"交屋",570,130,0],[3,"裝修",570,210,0],[2,"結構",570,290,0],[0,"開工前",0,232,0],[1,"地下",570,462,1]].filter(a=>COURSE[a[0]]).map(([i,t,x,y,w])=>`<a href="#phase-${i+1}"><text x="${x+20}" y="${y}" ${w?'style="fill:#fff"':""}>${t}</text></a>`).join(""):"")+"</svg>"};
+const CROP={wash:"400 228",stakes:"400 250",piles:"220 420",dwall:"220 390",pit:"220 370",raft:"220 370",setout:"220 260",crane:"100 8",scaffold:"320 120",rebar:"240 40",form:"270 50",roof:"240 30",water:"240 30",trees:"400 230",sign:"0 230",office:"0 230",docs:"0 200",lab:"20 228",fence:"0 230",plate:"160 230",people:"160 230",window:"160 150",facade:"160 130"};
+const gate=l=>l.gate?`<span class="gate">${l.gate}</span>`:"";
+let arm=false;
+function home(){const c=cur(),n=L.filter(done).length;
+ app.innerHTML=`<section class="hero"><div class="in"><div class="t"><h1>從一塊地，<br>學到拿使照、交屋</h1>
+ <p>照施工流程一課一課上。每學會一課，大樓就多長一塊。</p>
+ <div style="width:100%"><b>${n?`已完成 ${n} 課，共 ${L.length} 課`:`共 ${L.length} 課，每課約 3 分鐘`}</b><div class="bar"><i style="width:${n/L.length*100}%"></i></div></div>
+ ${c?`<a class="btn" href="#lesson-${c.id}">${n?"繼續":"開始"}第 ${c.n} 課：${c.title}</a>`:`<b>全部完成，大樓蓋好了。</b>`}</div>${scene(done,"0 0 720 600",1)}</div></section>
+ <section class="band how"><ol class="in"><li><b>看動畫</b>約 3 分鐘，認識這個工項</li><li><b>記流程</b>現場先做什麼、後做什麼</li><li><b>看重點</b>現場要看什麼，和哪張執照有關</li><li><b>答題過關</b>答對才會解鎖下一課</li></ol></section>
+ <section class="band"><div class="in"><div class="top"><h2>施工流程與課程順序</h2><div class="tools"><label for="open"><input type="checkbox" id="open" ${S.open?"checked":""}>講師模式：開放全部課程</label>${n?`<button class="txt" id="reset">${arm?"再按一次，確定清除":"清除我的進度"}</button>`:""}</div></div>
+ ${COURSE.map((p,i)=>`<section class="ph" id="phase-${i+1}"><header><h2>${p.name}</h2><p>${p.note}</p><b>${p.lessons.filter(done).length} / ${p.lessons.length} 課完成</b></header><ol>${p.lessons.map(l=>{const k=can(l),st=done(l)?"done":l===c?"now":"";
+  return`<li class="${st}"><span class="no">${l.n}</span><${k?`a href="#lesson-${l.id}"`:"div"} class="row"><h3>${l.title}${gate(l)}</h3><p>${l.what}${l.video?" <b>有影片</b>":""}</p><span class="s">${done(l)?"已完成":l===c?"上這一課":k?"可觀看":"未解鎖"}</span></${k?"a":"div"}></li>`}).join("")}</ol></section>`).join("")}</div></section>
+ <footer class="band"><div class="in"><p>紅框標示的是執照或勘驗關卡，沒通過就不能往下做。各縣市規定不同，地方規定以臺北市、新北市為例，實際請依工地所在地主管機關規定與公司主管指示。</p><p>本頁為初版，內容待工地主任或專任工程人員審閱。學習進度只存在這台裝置的瀏覽器。</p></div></footer>`;
+ $("open").onchange=e=>{S.open=e.target.checked;save();home();$("open").focus()};
+ if($("reset"))$("reset").onclick=()=>{if(arm){S.done=[];save()}arm=!arm;home()}}
+function lesson(l){const prev=L[l.n-2],next=L[l.n],q=l.quiz;
+ if(!can(l)){const c=cur();app.innerHTML=`<section class="band les"><div class="in"><div class="t"><h1>這一課還沒解鎖</h1><p>要先完成第 ${c.n} 課「${c.title}」。</p><a class="btn" href="#lesson-${c.id}">去上第 ${c.n} 課</a><a href="#home">回課程總覽</a></div></div></section>`;return}
+ const [x,y]=(CROP[l.part]||"240 110").split(" ");
+ app.innerHTML=`<section class="band les"><div class="in"><div class="t"><a href="#phase-${l.p+1}">回課程總覽</a><b>${COURSE[l.p].name}・第 ${l.n} 課，共 ${L.length} 課</b><h1>${l.title}</h1><p>${l.what}</p>${l.gate?`<span class="gate">關卡：${l.gate}</span>`:""}</div>
+ <div class="vid">${l.video?`<video controls playsinline preload="metadata" poster="${l.video.replace(".mp4",".jpg")}" src="${l.video}"></video>`:scene(a=>a.n<=l.n,`${x} ${y} 360 202`)+"<span>動畫製作中，先看下面的流程和重點</span>"}</div></div></section>
+ <section class="band"><div class="in"><h2>施工流程</h2><ol class="flow">${l.steps.map(s=>`<li>${s}</li>`).join("")}</ol></div></section>
+ <section class="band two" style="padding-top:0"><div><h2>現場重點</h2><ul class="pts">${l.points.map(s=>`<li>${s}</li>`).join("")}</ul><p class="lk"><b>和執照、查驗的關係</b>${l.link}</p></div>
+ <div><h2>答題過關</h2><p style="margin-top:12px;font-size:17px;font-weight:700">${q[0]}</p><div class="opt">${q[1].map((o,i)=>`<button data-i="${i}">${o}</button>`).join("")}</div><p id="fb" role="status"></p></div></section>
+ <div class="band" style="padding-top:0"><div class="in nav">${prev?`<a class="btn q" href="#lesson-${prev.id}">上一課：${prev.title}</a>`:`<a class="btn q" href="#home">課程總覽</a>`}<span id="nx"></span></div></div>`;
+ const go=()=>{$("nx").innerHTML=next?(can(next)?`<a class="btn" href="#lesson-${next.id}">下一課：${next.title}</a>`:""):(cur()?"":`<a class="btn" href="#home">看完成的大樓</a>`)};go();
+ const bs=[...app.querySelectorAll(".opt button")],right=()=>{bs[q[2]].className="ok";$("fb").innerHTML=`<b>答對了。</b>${q[3]}`};
+ if(done(l))right();
+ bs.forEach(b=>b.onclick=()=>{if(+b.dataset.i===q[2]){bs.forEach(z=>z.className="");if(!done(l)){S.done.push(l.id);save()}right();go()}else if(!done(l)){b.className="no2";$("fb").innerHTML="<b>還不對。</b>回頭看流程與重點，再選一次。"}})}
+function route(){const h=location.hash.slice(1);arm=false;const l=h.startsWith("lesson-")&&L.find(a=>a.id===h.slice(7));
+ if(l){lesson(l);scrollTo(0,0)}else{home();const e=h.startsWith("phase-")&&$(h);e?e.scrollIntoView():scrollTo(0,0)}}
+addEventListener("hashchange",route);route();
+}</script></body></html>
